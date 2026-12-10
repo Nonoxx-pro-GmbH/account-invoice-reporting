@@ -1,9 +1,14 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <odoo>
+<<<<<<< HEAD
+=======
+
+>>>>>>> rename module from account_invoice_comment_template to account_comment_template
     <template
         id="report_invoice_document_comments"
         inherit_id="account.report_invoice_document"
     >
+<<<<<<< HEAD
         <xpath expr="//div[@id='informations']" position="after">
             <t
                 t-set="before_comment_template_ids"
@@ -24,4 +29,21 @@
             </t>
         </xpath>
     </template>
+=======
+
+        <xpath expr="//table[@name='invoice_line_table']" position="before">
+            <p t-if="o.note1">
+                <span t-field="o.note1" />
+            </p>
+        </xpath>
+
+        <xpath expr="//div[@id='qrcode']" position="before">
+            <p t-if="o.note2">
+                <span t-field="o.note2" />
+            </p>
+        </xpath>
+
+    </template>
+
+>>>>>>> rename module from account_invoice_comment_template to account_comment_template
 </odoo>
