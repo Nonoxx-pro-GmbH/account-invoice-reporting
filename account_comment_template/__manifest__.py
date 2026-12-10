@@ -7,15 +7,9 @@
 {
     "name": "Account Comments",
     "summary": "Comments templates on invoice documents",
-<<<<<<< HEAD
-    "version": "20.0.1.0.0",
+    "version": "19.0.1.0.0",
     "category": "Accounting",
     "author": "Camptocamp, Tecnativa, Odoo Community Association (OCA)",
-=======
-    "version": "14.0.1.0.0",
-    "category": "Sale",
-    "author": "Camptocamp, " "Tecnativa, " "Odoo Community Association (OCA)",
->>>>>>> rename module from account_invoice_comment_template to account_comment_template
     "website": "https://github.com/OCA/account-invoice-reporting",
     "license": "AGPL-3",
     "installable": True,
