@@ -20,7 +20,7 @@
     "data": [
         "views/account_move_view.xml",
         "views/base_comment_template_view.xml",
-        "security/ir.model.access.csv",
+        "security/ir.access.csv",
         "views/report_invoice.xml",
     ],
 }
