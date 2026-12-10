@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+<<<<<<< HEAD
+=======
+
+>>>>>>> rename module from account_invoice_comment_template to account_comment_template
+    <menuitem
+        name="Document Comments"
+        id="menu_base_comment_template_invoice"
+        action="base_comment_template.action_base_comment_template"
+<<<<<<< HEAD
+        parent="account.account_account_menu"
+    />
+=======
+        parent="account.account_management_menu"
+    />
+
+>>>>>>> rename module from account_invoice_comment_template to account_comment_template
+</odoo>
